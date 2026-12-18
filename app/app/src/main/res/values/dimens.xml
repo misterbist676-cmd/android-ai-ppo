@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="marker_size">60dp</dimen>
+    <dimen name="overlay_width">240dp</dimen>
+</resources>

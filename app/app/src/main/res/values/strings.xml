@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Android AI PPO</string>
+    <string name="subtitle">Автономный ИИ-игрок на телефоне без ПК и USB</string>
+    <string name="check_permissions">Проверка разрешений</string>
+    <string name="permissions_hint">После выдачи всех разрешений нажмите «Запустить оверлей». ИИ-агент появится поверх любой игры.</string>
+    <string name="permission_overlay">Оверлей поверх окон</string>
+    <string name="permission_accessibility">Доступность (тапы и свайпы)</string>
+    <string name="permission_media_projection">Захват экрана</string>
+    <string name="grant_permission">Выдать разрешение</string>
+    <string name="start_overlay">Запустить оверлей</string>
+    <string name="stop_overlay">Остановить оверлей</string>
+    <string name="configure_buttons">Настроить кнопки</string>
+    <string name="mode_train">Обучать</string>
+    <string name="mode_play">Играть</string>
+    <string name="reward_plus">+ Награда</string>
+    <string name="reward_minus">- Штраф</string>
+    <string name="status_steps">Шаги: %d</string>
+    <string name="status_episodes">Эпизоды: %d</string>
+    <string name="status_reward">Награда: %.2f</string>
+    <string name="status_fps">FPS: %.1f</string>
+    <string name="close_overlay">Закрыть</string>
+    <string name="training">ОБУЧЕНИЕ</string>
+    <string name="playing">ИГРА</string>
+    <string name="permission_granted">Разрешено</string>
+    <string name="permission_denied">Не разрешено</string>
+
+    <!-- Чат -->
+    <string name="chat_title">Чат с ИИ-агентом</string>
+    <string name="chat_hint">Введите сообщение…</string>
+    <string name="chat_send">Отправить</string>
+    <string name="chat_clear">Очистить</string>
+    <string name="chat_button">Чат с ИИ</string>
+</resources>
