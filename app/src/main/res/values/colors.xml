@@ -1,0 +1,35 @@
+<resources>
+    <!-- Основные цвета — современная тёмная тема с акцентом -->
+    <color name="colorPrimary">#6366F1</color>
+    <color name="colorPrimaryDark">#4F46E5</color>
+    <color name="colorAccent">#22D3EE</color>
+
+    <!-- Фон приложения -->
+    <color name="bgPrimary">#0F172A</color>
+    <color name="bgSecondary">#1E293B</color>
+    <color name="bgCard">#334155</color>
+    <color name="bgSurface">#1E293B</color>
+
+    <!-- Текст -->
+    <color name="textPrimary">#F8FAFC</color>
+    <color name="textSecondary">#94A3B8</color>
+    <color name="textMuted">#64748B</color>
+    <color name="textWhite">#FFFFFF</color>
+
+    <!-- Статусы -->
+    <color name="textGreen">#34D399</color>
+    <color name="textRed">#F87171</color>
+    <color name="textAmber">#FBBF24</color>
+
+    <!-- Кнопки -->
+    <color name="buttonTrain">#22C55E</color>
+    <color name="buttonPlay">#3B82F6</color>
+    <color name="buttonReward">#F59E0B</color>
+    <color name="buttonPenalty">#EF4444</color>
+    <color name="buttonChat">#6366F1</color>
+    <color name="buttonDanger">#EF4444</color>
+
+    <!-- Разделители и границы -->
+    <color name="borderLight">#334155</color>
+    <color name="overlayBg">#00000080</color>
+</resources>

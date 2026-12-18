@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/overlay_bg">
+
+    <LinearLayout
+        android:id="@+id/overlayContainer"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Заголовок режима -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="20dp"
+                android:background="@color/colorAccent"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/overlayModeText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/training"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary" />
+        </LinearLayout>
+
+        <!-- Кнопки режима и настройки -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnToggleMode"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="@string/mode_train"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/textWhite"
+                android:backgroundTint="@color/buttonTrain"
+                android:paddingHorizontal="16dp"
+                style="@style/Widget.AndroidAIPPO.Button.Overlay" />
+
+            <Button
+                android:id="@+id/btnConfigure"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="@string/configure_buttons"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/textWhite"
+                android:backgroundTint="@color/colorPrimary"
+                android:paddingHorizontal="16dp"
+                android:layout_marginStart="8dp"
+                style="@style/Widget.AndroidAIPPO.Button.Overlay" />
+        </LinearLayout>
+
+        <!-- Кнопки наград -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btnRewardPlus"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="@string/reward_plus"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/textWhite"
+                android:backgroundTint="@color/buttonReward"
+                android:paddingHorizontal="12dp"
+                android:layout_marginEnd="4dp"
+                style="@style/Widget.AndroidAIPPO.Button.Overlay" />
+
+            <Button
+                android:id="@+id/btnRewardMinus"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="@string/reward_minus"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/textWhite"
+                android:backgroundTint="@color/buttonPenalty"
+                android:paddingHorizontal="12dp"
+                android:layout_marginStart="4dp"
+                style="@style/Widget.AndroidAIPPO.Button.Overlay" />
+        </LinearLayout>
+
+        <!-- Статистика -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/overlayStats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Шаги: 0\nЭпизоды: 0\nНаграда: 0.00\nFPS: 0.0"
+                android:textSize="13sp"
+                android:textColor="@color/textSecondary"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+        <!-- Кнопка закрытия -->
+        <Button
+            android:id="@+id/btnCloseOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="@string/close_overlay"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="@color/textMuted"
+            android:backgroundTint="@color/bgSecondary"
+            style="@style/Widget.AndroidAIPPO.Button.Overlay" />
+    </LinearLayout>
+
+</FrameLayout>

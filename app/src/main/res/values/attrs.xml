@@ -1,0 +1,6 @@
+<resources>
+    <declare-styleable name="ButtonConfig">
+        <attr name="markerColor" format="color" />
+        <attr name="markerSize" format="dimension" />
+    </declare-styleable>
+</resources>
