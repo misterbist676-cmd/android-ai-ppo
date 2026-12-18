@@ -78,9 +78,7 @@ class ScreenCaptureManager private constructor(
 
         imageReader = ImageReader.newInstance(width, height, ImageFormat.RGBA_8888, 2)
 
-        val display = context.getSystemService(Context.DISPLAY_SERVICE) as android.hardware.display.DisplayManager
-        val displayInfo = display.displayList?.firstOrNull()?.display
-        val density = displayInfo?.realMetrics?.densityDpi ?: DisplayManager.DENSITY_DEFAULT
+        val density = context.resources.displayMetrics.densityDpi
 
         virtualDisplay = mediaProjection!!.createVirtualDisplay(
             "AI-PPO-Capture",

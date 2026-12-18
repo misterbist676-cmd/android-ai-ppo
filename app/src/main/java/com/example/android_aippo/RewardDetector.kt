@@ -20,15 +20,15 @@ class RewardDetector(
     private val damagePenalty = -5.0         // штраф за потерю HP / поражение
 
     // Настраиваемые зоны (нормализованные 0..1)
-    private val hitZoneTop = 0.4f
-    private val hitZoneBottom = 0.6f
-    private val hitZoneLeft = 0.4f
-    private val hitZoneRight = 0.6f
+    private var hitZoneTop = 0.4f
+    private var hitZoneBottom = 0.6f
+    private var hitZoneLeft = 0.4f
+    private var hitZoneRight = 0.6f
 
-    private val damageZoneTop = 0.3f
-    private val damageZoneBottom = 0.7f
-    private val damageZoneLeft = 0.3f
-    private val damageZoneRight = 0.7f
+    private var damageZoneTop = 0.3f
+    private var damageZoneBottom = 0.7f
+    private var damageZoneLeft = 0.3f
+    private var damageZoneRight = 0.7f
 
     private val damageRedThreshold = 150f   // порог ярко-красного для урона
 

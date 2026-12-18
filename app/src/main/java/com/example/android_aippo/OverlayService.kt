@@ -17,6 +17,7 @@ import android.view.WindowManager
 import android.widget.Button
 import android.widget.TextView
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import com.example.android_aippo.databinding.OverlayLayoutBinding
 
 class OverlayService : Service() {
@@ -114,7 +115,10 @@ class OverlayService : Service() {
             binding.overlayModeText.text = if (isTrainingMode) getString(R.string.training) else getString(R.string.playing)
             binding.btnToggleMode.text = if (isTrainingMode) getString(R.string.mode_train) else getString(R.string.mode_play)
             binding.overlayModeText.setTextColor(
-                if (isTrainingMode) R.color.textGreen else R.color.colorPrimary
+                ContextCompat.getColor(
+                    this,
+                    if (isTrainingMode) R.color.textGreen else R.color.colorPrimary
+                )
             )
             saveStats()
 

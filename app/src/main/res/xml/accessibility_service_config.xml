@@ -2,7 +2,7 @@
     android:description="@string/app_name"
     android:accessibilityEventTypes="typeAllMask"
     android:accessibilityFeedbackType="feedbackGeneric"
-    android:accessibilityFlags="flagDefault|flagRequestFingerprintGestures|flagRetrieveInteractiveWindows|flagReportViewIds|flagEnforceContentDescriptions"
+    android:accessibilityFlags="flagDefault|flagRequestFingerprintGestures|flagRetrieveInteractiveWindows|flagReportViewIds"
     android:canRetrieveWindowContent="true"
     android:canPerformGestures="true"
     android:canRequestEnhancedWebAccessibility="false"

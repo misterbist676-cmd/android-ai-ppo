@@ -135,7 +135,7 @@ class ChatActivity : AppCompatActivity() {
         tv.text = displayText
         tv.textSize = 14f
         tv.setPadding(16, 12, 16, 12)
-        tv.layoutParams = ViewGroup.LayoutParams(
+        tv.layoutParams = ViewGroup.MarginLayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.WRAP_CONTENT
         )

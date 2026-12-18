@@ -46,7 +46,7 @@ class ButtonConfigActivity : AppCompatActivity() {
         instruction.text = "Перетащите маркеры на нужные кнопки игры, затем нажмите Назад для сохранения"
         instruction.textSize = 16f
         instruction.setPadding(16, 16, 16, 16)
-        instruction.setBackgroundColor(0xCC000000)
+        instruction.setBackgroundColor(0xCC000000.toInt())
         instruction.textColor = 0xFFFFFFFF.toInt()
         container.addView(instruction)
 

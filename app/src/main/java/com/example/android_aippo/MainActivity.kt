@@ -109,14 +109,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun requestMediaProjectionPermission() {
-        // MediaProjection разрешение запрашивается через ScreenCaptureService
-        val intent = Intent(this, ScreenCaptureService::class.java)
-        intent.action = "REQUEST_MEDIA_PROJECTION"
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            startForegroundService(intent)
-        } else {
-            startService(intent)
-        }
+        // Показываем системный диалог «Начать запись экрана» и получаем результат в onActivityResult
+        val intent = mediaProjectionManager.createScreenCaptureIntent()
+        startActivityForResult(intent, REQUEST_MEDIA_PROJECTION)
     }
 
     private fun checkAllPermissions(): Boolean {
@@ -132,7 +127,7 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.permission_denied)
         }
         binding.permOverlayStatus.setTextColor(
-            if (isOverlayPermissionGranted()) R.color.textGreen else R.color.textRed
+            ContextCompat.getColor(this, if (isOverlayPermissionGranted()) R.color.textGreen else R.color.textRed)
         )
 
         binding.permAccessibilityStatus.text = if (isAccessibilityServiceEnabled()) {
@@ -141,7 +136,7 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.permission_denied)
         }
         binding.permAccessibilityStatus.setTextColor(
-            if (isAccessibilityServiceEnabled()) R.color.textGreen else R.color.textRed
+            ContextCompat.getColor(this, if (isAccessibilityServiceEnabled()) R.color.textGreen else R.color.textRed)
         )
 
         binding.permMediaProjectionStatus.text = if (isMediaProjectionPermissionGranted()) {
@@ -150,7 +145,7 @@ class MainActivity : AppCompatActivity() {
             getString(R.string.permission_denied)
         }
         binding.permMediaProjectionStatus.setTextColor(
-            if (isMediaProjectionPermissionGranted()) R.color.textGreen else R.color.textRed
+            ContextCompat.getColor(this, if (isMediaProjectionPermissionGranted()) R.color.textGreen else R.color.textRed)
         )
     }
 
